@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taledisconnect.github.io/kingdom-come-2-helper/sitemap.xml
